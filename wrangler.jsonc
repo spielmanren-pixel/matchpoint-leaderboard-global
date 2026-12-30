@@ -1,0 +1,12 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "matchpoint-leaderboard-global",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "matchpoint-leaderboard","database_id": "ac5ad804-7bed-4ab9-95cc-d0b7215bcf4b"
+		}
+	]
+}
